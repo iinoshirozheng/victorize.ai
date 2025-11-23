@@ -1,0 +1,5 @@
+{
+  "name": "Vectorize",
+  "description": "A developer-centric tool to convert raster images into scalable SVG vectors using client-side processing.",
+  "requestFramePermissions": []
+}
